@@ -6,8 +6,8 @@
   <a href="https://aryadevweb.github.io/MyPortofolio/" target="_blank">
     <img alt="Portfolio" src="https://img.shields.io/badge/Website-My%20Portfolio-blue?style=for-the-badge&logo=google-chrome&logoColor=white">
   </a>
-  <a href="mailto:acchaveam@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-acchaveam%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white">
+  <a href="mailto:angga.ariya.dev@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/Email-angga.ariya.dev%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
   <a href="https://github.com/codexhift">
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-codexhift-black?style=for-the-badge&logo=github&logoColor=white">
