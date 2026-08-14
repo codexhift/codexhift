@@ -19,9 +19,9 @@
 ### 👨‍💻 About Me
 
 - 🔭 I’m currently working on **[WEB3 Cloud Storage](https://github.com/codexhift/web3_cloud_storage)**
-- 🌱 I’m currently learning **React, Laravel, Solidity, Node**
-- 💬 Ask me about **Laravel, React, and Fullstack Development**
-- 📫 How to reach me: **[acchaveam@gmail.com](mailto:acchaveam@gmail.com)**
+- 🌱 I’m currently learning **Next JS, .NET, Laravel, Solidity, Node**
+- 💬 Ask me about **Laravel, Next JS, and Fullstack Development**
+- 📫 How to reach me: **[angga.ariya.dev@gmail.com](mailto:angga.ariya.dev@gmail.com)**
 - ⚡ Fun fact: *I love writing clean code and learning new technologies!*
 
 ---
@@ -30,15 +30,47 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,laravel" alt="skills" />
+    <img src="https://skillicons.dev/icons?i=nextjs,laravel,dotnet,flutter" alt="frameworks" />
     <br><br>
-    <img src="https://skillicons.dev/icons?i=python,dart,flutter,solidity" alt="skills" />
+    <img src="https://skillicons.dev/icons?i=python,dart,php,cs" alt="languages" />
     <br><br>
-    <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase" alt="skills" />
+    <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="databases" />
     <br><br>
-    <img src="https://skillicons.dev/icons?i=git,bash,linux,docker,postman,figma,tailwind" alt="skills" />
+    <img src="https://skillicons.dev/icons?i=git,docker,postman,figma,firebase" alt="tools" />
   </a>
 </p>
+
+---
+
+### 🚀 Featured Projects
+
+Here are some of my featured projects, showcasing my work across various technologies and architectures.
+
+<p align="left">
+  <a href="https://github.com/codexhift/my-portfolio">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codexhift&repo=my-portfolio&theme=radical&hide_border=true" alt="My Portfolio" />
+  </a>
+  <a href="https://github.com/codexhift/laravel-cloud-storage">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codexhift&repo=laravel-cloud-storage&theme=radical&hide_border=true" alt="Laravel Cloud Storage" />
+  </a>
+  <a href="https://github.com/codexhift/dotnet-cloud-storage">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codexhift&repo=dotnet-cloud-storage&theme=radical&hide_border=true" alt=".NET Cloud Storage" />
+  </a>
+  <a href="https://github.com/codexhift/web3-cloud-storage">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codexhift&repo=web3-cloud-storage&theme=radical&hide_border=true" alt="Web3 Cloud Storage" />
+  </a>
+  <a href="https://github.com/codexhift/cloud-storage-mobile">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codexhift&repo=cloud-storage-mobile&theme=radical&hide_border=true" alt="Cloud Storage Mobile" />
+  </a>
+</p>
+
+**Project Details:**
+
+*   **[my-portfolio](https://github.com/codexhift/my-portfolio)**: A modern portfolio website built with **Next.js**.
+*   **[laravel-cloud-storage](https://github.com/codexhift/laravel-cloud-storage)**: A web-based cloud storage application using **Laravel** with **Filament** (TALL stack) and **Breeze** for authentication.
+*   **[dotnet-cloud-storage](https://github.com/codexhift/dotnet-cloud-storage)**: A cloud storage implementation with **Model-View-Controller (MVC)** architecture using **.NET**.
+*   **[web3-cloud-storage](https://github.com/codexhift/web3-cloud-storage)**: A decentralized cloud storage project leveraging **Hardhat** (local), **Solidity**, **Pinata** (IPFS), and **Tailwind CSS**.
+*   **[cloud-storage-mobile](https://github.com/codexhift/cloud-storage-mobile)**: A mobile cloud storage application developed using **Flutter**.
 
 ---
 
